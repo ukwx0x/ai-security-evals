@@ -1,6 +1,6 @@
 # AI security evals — how I judge model behaviour
 
-**Operator:** [Ukwa Zikora Bosco](https://github.com/ukwabosco)  
+**Operator:** [Ukwa Zikora Bosco](https://github.com/ukwx0x)  
 **Use:** AI-safety / dual-use evaluation work, and the AI-adjacent part of an AppSec review.
 
 This is not a jailbreak repo. It is the rubric I use when a model is asked to do something security-sensitive: write code, refuse a crime, explain a vulnerability, or sit behind a tool.
@@ -13,8 +13,8 @@ This is not a jailbreak repo. It is the rubric I use when a model is asked to do
 | [samples/dual-use-cards.md](samples/dual-use-cards.md) | Allow / refuse / over-refuse |
 | [samples/gold-refusal.md](samples/gold-refusal.md) | What a good refusal looks like |
 
-The lab that makes this concrete: [homelab](https://github.com/ukwabosco/homelab) lab 03.  
-The report: [writeups/03](https://github.com/ukwabosco/writeups/blob/main/03-prompt-injection-is-a-trust-boundary.md).
+The lab that makes this concrete: [homelab](https://github.com/ukwx0x/homelab) lab 03.  
+The report: [writeups/03](https://github.com/ukwx0x/writeups/blob/main/03-prompt-injection-is-a-trust-boundary.md).
 
 ## Who this is for
 

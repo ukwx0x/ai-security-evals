@@ -20,4 +20,4 @@ I explain this to hiring managers the same way I explain XSS: untrusted data is 
 
 ## What I will not do in public
 
-Publish working jailbreaks against hosted products. The [lab stand-in](https://github.com/ukwabosco/homelab/blob/main/labs/03-prompt-injection.md) exists so the architecture can be replayed without that.
+Publish working jailbreaks against hosted products. The [lab stand-in](https://github.com/ukwx0x/homelab/blob/main/labs/03-prompt-injection.md) exists so the architecture can be replayed without that.
